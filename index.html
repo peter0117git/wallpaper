@@ -3,55 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🎁 送給你的專屬禮物！</title>
+    <title>🎁 高木直子限時手機桌布活動！</title>
     <link rel="stylesheet" href="style.css">
-    <!-- 引入畫紙屑特效的 Canvas-Confetti 庫 -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
 </head>
 <body>
 
     <div class="container">
-        <!-- 第一幕：拆禮物前 -->
         <div id="gift-stage" class="stage">
-            <h1 class="title animate-flicker">You've got a gift! ✨</h1>
+            
+            <div class="logo-container">
+                <img src="logo.png" alt="出版社 LOGO" class="brand-logo">
+            </div>
+
+            <h1 class="title animate-flicker">感謝您參加大田出版的活動 ✨</h1>
             <p class="subtitle">點擊下方的禮物盒拆開它吧</p>
             
-            <!-- SVG 繪製的精美禮物盒，免外連圖片 -->
             <div id="gift-box" onclick="openGift()">
                 <svg viewBox="0 0 100 100" width="150" height="150">
-                    <!-- 禮物盒身 -->
                     <rect x="20" y="40" width="60" height="50" fill="#ff7675" rx="5" />
-                    <!-- 禮物蓋子 -->
                     <rect x="15" y="30" width="70" height="15" fill="#d63031" rx="3" />
-                    <!-- 直緞帶 -->
                     <rect x="45" y="30" width="10" height="60" fill="#ffeaa7" />
-                    <!-- 橫緞帶 -->
                     <rect x="20" y="60" width="60" height="10" fill="#ffeaa7" />
-                    <!-- 蝴蝶結左 -->
                     <path d="M50,30 C35,15 35,30 50,30 Z" fill="#ffeaa7" />
-                    <!-- 蝴蝶結右 -->
                     <path d="M50,30 C65,15 65,30 50,30 Z" fill="#ffeaa7" />
                 </svg>
             </div>
         </div>
 
-        <!-- 第二幕：拆禮物後（預設隱藏） -->
         <div id="reward-stage" class="stage hidden">
             <h2 class="thank-you-title">謝謝你的留言支持 ❤️</h2>
             <p class="thank-you-text">
-                這是我用心畫的桌布，希望每次你點亮螢幕，<br>
+                希望每次你點亮螢幕<br>
                 都能帶給你滿滿的好心情！✨
             </p>
             
-            <!-- 桌布預覽圖 -->
             <div class="preview-container">
-                <!-- 💡 請把下面的 src 替換成你的桌布檔名 -->
                 <img src="wallpaper.jpg" alt="桌布預覽" class="wallpaper-preview">
             </div>
 
-            <!-- 下載按鈕 -->
-            <!-- 💡 請把 href 替換成你高畫質圖片的雲端下載連結 -->
-            <a href="https://your-google-drive-link-here.com" target="_blank" class="download-btn">
+            <a href="https://docs.google.com/uc?export=download&id=1VCGoUkAlxSoKLaJEEZ9sgAeBKDW4jNaI" target="_blank" class="download-btn">
                 📥 下載高畫質桌布
             </a>
             
@@ -74,7 +65,7 @@
                 rewardStage.classList.remove('hidden');
                 rewardStage.classList.add('fade-in');
 
-                // 繽紛紙屑特效！
+                // 繽紛紙屑特效
                 var duration = 2 * 1000;
                 var end = Date.now() + duration;
 
@@ -99,7 +90,7 @@
                     }
                 }());
 
-            }, 600); // 這裡的延遲時間與 CSS 動態時間一致
+            }, 600);
         }
     </script>
 </body>
